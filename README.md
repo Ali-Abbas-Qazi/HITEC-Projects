@@ -34,8 +34,6 @@ Each semester has its own folder, and each project folder is named after its cou
 | 3 | Artificial Intelligence | [Lab work 1 to 8](Semester-3/Artificial-Intelligence/Labs) | Python, Jupyter |
 | 3 | Data Structures and Algorithms | [City Map Route Finder](Semester-3/DSA-City-Map-Route-Finder) | C++, Dijkstra, min-heap |
 | 2 | Object-Oriented Programming (lab + CCP) | [Assignment Management System](Semester-2/OOP-Assignment-Management-System) | Java, Swing |
-| 2 | Digital Logic Design Lab | [Electronic Piano](Semester-2/DLD-Electronic-Piano) | 555 timer circuit |
-| 2 | Entrepreneurship | [AICS DevTech business plan](Semester-2/Entrepreneurship-AICS-DevTech-Business-Plan) | Business plan |
 | 1 | AICT Lab | [Restaurant Website](Semester-1/AICT-Restaurant-Website) | HTML, CSS |
 | 1 | Programming Fundamentals Lab | [Library Management System](Semester-1/PF-Library-Management-System) | C++ |
 | 1 | Programming Fundamentals (CCP) | [Library Book Inventory](Semester-1/PF-CCP-Library-Book-Inventory) | C++ |
@@ -51,8 +49,6 @@ HITEC-Projects/
 │   ├── PF-CCP-Library-Book-Inventory/
 │   └── PF-Library-Management-System/
 ├── Semester-2/
-│   ├── DLD-Electronic-Piano/
-│   ├── Entrepreneurship-AICS-DevTech-Business-Plan/
 │   └── OOP-Assignment-Management-System/
 ├── Semester-3/
 │   ├── Artificial-Intelligence/
