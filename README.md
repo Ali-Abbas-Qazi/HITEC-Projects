@@ -18,37 +18,37 @@
 | **Languages** | C++, Java, Python, HTML/CSS |
 | **Security work** | My internship and security projects have their own repos: see my [GitHub profile](https://github.com/Ali-Abbas-Qazi) |
 
-Each project sits in its own folder (semester, then course, then project) with a README that explains what it does and how to run it.
+Each semester has its own folder, and each project folder is named after its course (PF, OOP, DSA and so on) with a README that explains what it does and how to run it.
 
 ## Projects
 
 | Semester | Course | Project | Built with |
 |:---:|---|---|---|
-| 3 | Information Security | [Insider Threat Detection Tool](Semester-3/Information-Security/Insider-Threat-Detection) | Python, watchdog, SHA-256 |
+| 3 | Information Security | [Insider Threat Detection Tool](Semester-3/InfoSec-Insider-Threat-Detection) | Python, watchdog, SHA-256 |
 | 3 | Artificial Intelligence | [App Rating Prediction (semester project)](Semester-3/Artificial-Intelligence/Semester-Project-App-Rating-Prediction) | Python, pandas, scikit-learn |
 | 3 | Artificial Intelligence | [Open-ended lab: search agent, expert system, hybrid model](Semester-3/Artificial-Intelligence/OEL) | Python, scikit-learn |
 | 3 | Artificial Intelligence | [Lab work 1 to 8](Semester-3/Artificial-Intelligence/Labs) | Python, Jupyter |
-| 3 | Data Structures and Algorithms | [City Map Route Finder](Semester-3/Data-Structures-and-Algorithms/City-Map-Route-Finder) | C++, Dijkstra, min-heap |
-| 2 | Object-Oriented Programming | [Assignment Management System](Semester-2/Object-Oriented-Programming/Assignment-Management-System) | Java, Swing |
-| 1 | AICT Lab | [Restaurant Website](Semester-1/AICT-Lab/Restaurant-Website) | HTML, CSS |
-| 1 | Programming Fundamentals | [Library Management System](Semester-1/Programming-Fundamentals/Library-Management-System) | C++ |
+| 3 | Data Structures and Algorithms | [City Map Route Finder](Semester-3/DSA-City-Map-Route-Finder) | C++, Dijkstra, min-heap |
+| 2 | Object-Oriented Programming | [Assignment Management System](Semester-2/OOP-Assignment-Management-System) | Java, Swing |
+| 1 | AICT Lab | [Restaurant Website](Semester-1/AICT-Restaurant-Website) | HTML, CSS |
+| 1 | Programming Fundamentals | [Library Management System](Semester-1/PF-Library-Management-System) | C++ |
 
 ## Folder layout
 
 ```
 HITEC-Projects/
 ├── Semester-1/
-│   ├── AICT-Lab/Restaurant-Website/
-│   └── Programming-Fundamentals/Library-Management-System/
+│   ├── AICT-Restaurant-Website/
+│   └── PF-Library-Management-System/
 ├── Semester-2/
-│   └── Object-Oriented-Programming/Assignment-Management-System/
+│   └── OOP-Assignment-Management-System/
 └── Semester-3/
     ├── Artificial-Intelligence/
     │   ├── Labs/
     │   ├── OEL/
     │   └── Semester-Project-App-Rating-Prediction/
-    ├── Data-Structures-and-Algorithms/City-Map-Route-Finder/
-    └── Information-Security/Insider-Threat-Detection/
+    ├── DSA-City-Map-Route-Finder/
+    └── InfoSec-Insider-Threat-Detection/
 ```
 
 The most security-relevant piece here is the Insider Threat Detection Tool. It plants decoy files, watches them with a file-system monitor and logs a SHA-256 hash for every touch, which is the same idea as honeytokens and file integrity monitoring in a SOC.
