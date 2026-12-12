@@ -30,3 +30,11 @@ The script creates the `Decoy_Files/` folder on first run, then monitors it unti
 ## Limitations
 
 It watches one folder and only reports file events, so it can't tell a read from an open-and-close on most systems, and it trusts the local username. A real deployment would forward these events to a SIEM (Wazuh, Splunk) and correlate them with logon data.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `insider_threat_detection.py` | The monitoring script |
+| `requirements.txt` | Python dependency (`watchdog`) |
+| `Project_Report.pdf` | Semester project report |

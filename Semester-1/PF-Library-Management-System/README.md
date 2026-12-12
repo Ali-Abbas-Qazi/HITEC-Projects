@@ -12,3 +12,5 @@ Each book is a `struct` (ID, title, author, availability) stored in an array. Th
 g++ library_management_system.cpp -o library
 ./library
 ```
+
+`Project_Report.pdf` is the report submitted with the project.

@@ -15,3 +15,4 @@ Download the folder and open `Home.html` in a browser. Everything is plain HTML 
 | `Home.html` | Page structure, one `<section>` per part of the page |
 | `Style.css` | Layout, colours and responsive rules |
 | `images/` | Menu and section images |
+| `Project_Report.pdf` | Report submitted for the course |

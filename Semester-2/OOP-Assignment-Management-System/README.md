@@ -10,6 +10,8 @@ There are two modes. In **student mode** you enter your name and registration nu
 |---|---|
 | `AssignmentSystem.java` | Console, menu driven |
 | `AssignmentSystemGUI.java` | Swing windows for the same two modes |
+| `Lab_Project_Report.pdf` | Lab semester project report |
+| `CCP_Report.pdf` | Report for the theory course's Complex Computing Problem, which used the same system |
 
 It covers the main OOP course topics: classes and static members, file I/O with exception handling, and GUI event listeners.
 
